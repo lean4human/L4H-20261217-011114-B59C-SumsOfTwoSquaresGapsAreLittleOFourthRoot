@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011114-B59C-SumsOfTwoSquaresGapsAreLittleOFourthRoot",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "db4f0d8559a1c6d3dc3e6e31df0b6a38e59d76b4c5aa6f61f1b5d37010ca2cf6",
+      "source": {
+        "revision": "3eded759b6c8d20261bfa668a0b229ee90bcd6f5",
+        "path": "README.md",
+        "sha256": "8cfb002f2625bb6eeb1250c1dd5fe7c93048cc566cf302d2cbbb185116e1159f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 103, PDF p. 1, paragraph beginning “Denote by”, sentence beginning “It has been conjectured”.",
+        "prior_credit": "Bambah and Chowla established the fourth-root upper bound with a fixed constant. Erdős’s 1951 paper records the little-o conjecture without naming its proposer and revisits it in 1957 and 1961. Kalmynin restates the question for the distance to the set."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $d_k=o(a_k^{1/4})$ as $k\\to\\infty$? That is, for every real $c>0$ there exists an integer $N\\ge 0$ such that $d_k<c\\,a_k^{1/4}$ whenever $a_k\\ge N$.",
+          "title": "The little-o fourth-root conjecture for gaps between sums of two squares",
+          "value": "The target tests whether the multiplier in the fourth-root upper bound can be made arbitrarily small beyond a threshold."
+        },
+        "zh": {
+          "statement": "当 $k\\to\\infty$ 时，是否有 $d_k=o(a_k^{1/4})$？也就是说，对每个实数 $c>0$，是否存在整数 $N\\ge 0$，使得当 $a_k\\ge N$ 时都有 $d_k<c\\,a_k^{1/4}$？",
+          "title": "两平方和数相邻间隔的四次方根小 o 猜想",
+          "value": "冻结目标检验四次方根上界的系数能否在充分大的左端点处取得任意小。"
+        }
+      }
+    }
+  }
 }
